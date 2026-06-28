@@ -11,6 +11,6 @@
     "build": "npm --prefix frontend run build"
   },
   "devDependencies": {
-    "concurrently": "^9.0.1"
+    "concurrently": "^9.2.3"
   }
 }
